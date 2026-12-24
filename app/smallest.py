@@ -1,2 +1,2 @@
 def smallest(items):
-    return min(items)
+    return min(items, default=None)
